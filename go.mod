@@ -4,7 +4,7 @@ go 1.25.14
 
 require (
 	github.com/drone/drone-go v1.7.1
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 )
 
 require (
